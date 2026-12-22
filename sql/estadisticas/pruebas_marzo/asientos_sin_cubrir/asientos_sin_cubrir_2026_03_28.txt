@@ -1,0 +1,2 @@
+asientos_sin_cubrir
+6

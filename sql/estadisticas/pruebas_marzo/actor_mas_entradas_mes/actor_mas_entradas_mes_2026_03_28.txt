@@ -1,0 +1,2 @@
+nombre	total_entradas
+Intérprete ficticio 02	48

@@ -1,0 +1,2 @@
+titulo	num_proyecciones_completas
+Galaxia Final	6

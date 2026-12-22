@@ -1,0 +1,7 @@
+id_proyeccion	asientos_libres	fecha_hora_proyeccion	id_pelicula	id_cine	numero_sala
+2	0	2026-03-22 18:00:00	1	1	2
+3	0	2026-03-22 22:00:00	1	1	2
+4	0	2026-03-23 20:00:00	1	1	2
+5	0	2026-03-24 20:00:00	1	1	2
+6	0	2026-03-25 20:00:00	1	1	2
+7	0	2026-03-27 20:00:00	1	1	2
